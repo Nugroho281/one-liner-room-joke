@@ -8,20 +8,23 @@ Entry for [The One-Liner Room: Funniest Programmer Joke](https://make.fun/compet
 
 ## The joke
 
-> The error said 'something went wrong' and the logs agreed, word for word.
+> I fixed the bug by deleting the feature, and the users thanked me for the performance boost.
 
-One line, 73 characters — a programmer joke that turns on its last few words.
+One line, 92 characters — a programmer joke that turns on its last few words.
 It was picked by blind self-judging: it won 8 of 8 pairwise games against two
 other original variants and two well-known cliche lines, under the competition's
 published judge criteria (recognisable programmer week, late turn, clear on
 first read, sounds spoken aloud, every word working).
 
-This is the V2 entry. The V1 line ("Our standup ran so long the sprint ended
-before it did.") scored well in self-judging but was excluded from round 1
-because another account's earlier entry held the same text — so V2 uses a
-deliberately specific, invented premise (logs parroting the useless error
-message word for word) that is very unlikely to collide verbatim with any
-other entry.
+This is the V3 entry. V1 ("Our standup ran so long the sprint ended before it
+did.") was excluded from round 1 because another account's earlier entry held
+the same text. V2 ("The error said 'something went wrong' and the logs agreed,
+word for word.") scored R2 #1,002/2,472, judge 42.0% — a mild observation
+whose turn only repeats the same vagueness instead of flipping it. V3 fixes
+that: deleting the feature (destruction) is rewarded as a performance win, so
+the last words flip "fixed" from repair to sabotage-praised — a genuine
+reversal, and a specific invented premise that is very unlikely to collide
+verbatim with any other entry.
 
 ## How it works
 
